@@ -1,0 +1,2308 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>机械设计实习生求职个人简介 | 朱旭桓</title>
+  <meta name="description" content="朱旭桓 - 机械设计实习生求职个人简介。北京交通大学机械工程研一在读，专注精密机电结构设计、机器人机构、CAE有限元仿真与样机全闭环落地。" />
+  <style>
+    /* =========================================
+       设计系统变量（精密工业蓝图美学）
+    ========================================= */
+    :root {
+      --bg-page: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-surface-alt: #f1f5f9;
+      --bg-glass: rgba(255, 255, 255, 0.86);
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --border-color: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --accent-soft: rgba(29, 78, 216, 0.08);
+      --accent-border: rgba(29, 78, 216, 0.24);
+      --cyan: #0284c7;
+      --gold: #b45309;
+      --gold-bg: rgba(245, 158, 11, 0.12);
+      --gold-border: rgba(245, 158, 11, 0.35);
+      --grid-line: rgba(15, 23, 42, 0.036);
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 8px 24px -4px rgba(15, 23, 42, 0.07), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 18px 40px -10px rgba(15, 23, 42, 0.12);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", "Cascadia Code", "Fira Code", Consolas, monospace;
+      --transition: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #090e1a;
+      --bg-surface: #111827;
+      --bg-surface-alt: #182234;
+      --bg-glass: rgba(17, 24, 39, 0.86);
+      --text-primary: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --border-color: #1e293b;
+      --border-strong: #334155;
+      --accent: #38bdf8;
+      --accent-hover: #7dd3fc;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --accent-border: rgba(56, 189, 248, 0.3);
+      --cyan: #22d3ee;
+      --gold: #fbbf24;
+      --gold-bg: rgba(251, 191, 36, 0.14);
+      --gold-border: rgba(251, 191, 36, 0.36);
+      --grid-line: rgba(148, 163, 184, 0.055);
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
+      --shadow-md: 0 10px 28px -6px rgba(0, 0, 0, 0.45);
+      --shadow-lg: 0 22px 46px -12px rgba(0, 0, 0, 0.65);
+    }
+
+    /* =========================================
+       基础重置与工程蓝图背景
+    ========================================= */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 36px 36px;
+      transition: background-color var(--transition), color var(--transition);
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* 阅读进度条 */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--cyan));
+      z-index: 1001;
+      transition: width 0.08s linear;
+    }
+
+    /* =========================================
+       顶部导航栏
+    ========================================= */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: var(--bg-glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-color);
+      transition: background-color var(--transition), border-color var(--transition);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, var(--accent), var(--cyan));
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: 0 4px 12px var(--accent-border);
+      transition: transform var(--transition);
+    }
+
+    .brand:hover .brand-mark {
+      transform: rotate(-6deg) scale(1.06);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-size: 15px;
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-links a {
+      padding: 7px 13px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: all var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      height: 36px;
+      padding: 0 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 600;
+      transition: all var(--transition);
+    }
+
+    .icon-btn:hover {
+      border-color: var(--accent-border);
+      color: var(--accent);
+      background: var(--accent-soft);
+      transform: translateY(-1px);
+    }
+
+    .icon-btn svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      width: 36px;
+      padding: 0;
+    }
+
+    /* =========================================
+       首屏入场轻动画
+    ========================================= */
+    @keyframes fadeUpIn {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-anim {
+      opacity: 0;
+      animation: fadeUpIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .delay-1 { animation-delay: 0.06s; }
+    .delay-2 { animation-delay: 0.14s; }
+    .delay-3 { animation-delay: 0.22s; }
+    .delay-4 { animation-delay: 0.30s; }
+    .delay-5 { animation-delay: 0.38s; }
+
+    /* =========================================
+       Hero 首屏区域（含求职大标题 + 教育经历）
+    ========================================= */
+    .hero {
+      padding: 50px 0 48px;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.24fr 0.96fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.22);
+      animation: pulse 2.2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.22); opacity: 0.7; }
+    }
+
+    /* 求职大标题 */
+    .hero-banner-title {
+      font-size: clamp(28px, 3.8vw, 42px);
+      font-weight: 850;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      margin-bottom: 14px;
+      background: linear-gradient(120deg, var(--text-primary) 20%, var(--accent) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-name-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .hero-name {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .eng-tag {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      padding: 3px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--accent-border);
+      background: var(--accent-soft);
+      letter-spacing: 0.04em;
+    }
+
+    .hero-subtitle {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    .hero-desc {
+      font-size: 14.8px;
+      color: var(--text-muted);
+      max-width: 590px;
+      margin-bottom: 24px;
+      line-height: 1.75;
+    }
+
+    /* 首屏三按钮组 */
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+      margin-bottom: 28px;
+    }
+
+    .btn-primary, .btn-secondary, .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: all var(--transition);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 6px 18px var(--accent-border);
+    }
+
+    [data-theme="dark"] .btn-primary {
+      color: #06131f;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px var(--accent-border);
+    }
+
+    .btn-primary svg, .btn-secondary svg {
+      transition: transform var(--transition);
+    }
+
+    .btn-primary:hover svg {
+      transform: translateX(3px);
+    }
+
+    .btn-secondary {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+      transform: translateY(-2px);
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 11px;
+    }
+
+    .kpi-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 13px 12px;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .kpi-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent-border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .kpi-val {
+      font-family: var(--font-mono);
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.25;
+      margin-bottom: 3px;
+    }
+
+    .kpi-val.highlight {
+      color: var(--accent);
+    }
+
+    .kpi-label {
+      font-size: 11.8px;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+
+    /* 右侧精密档案卡（内置教育经历） */
+    .profile-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .profile-card:hover {
+      border-color: var(--accent-border);
+    }
+
+    /* 工程图纸角标装饰 */
+    .profile-card::before,
+    .profile-card::after {
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border-color: var(--accent);
+      border-style: solid;
+      opacity: 0.45;
+      pointer-events: none;
+    }
+
+    .profile-card::before {
+      top: 12px;
+      left: 12px;
+      border-width: 2px 0 0 2px;
+    }
+
+    .profile-card::after {
+      bottom: 12px;
+      right: 12px;
+      border-width: 0 2px 2px 0;
+    }
+
+    .card-section-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.06em;
+      margin-bottom: 12px;
+    }
+
+    /* 首屏教育经历时间轴 */
+    .hero-edu-box {
+      background: var(--bg-surface-alt);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 16px 16px 14px;
+      margin-bottom: 14px;
+    }
+
+    .timeline {
+      position: relative;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 5px;
+      top: 7px;
+      bottom: 7px;
+      width: 2px;
+      background: var(--border-strong);
+    }
+
+    .timeline-item {
+      position: relative;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -20px;
+      top: 5px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--bg-surface);
+      border: 3px solid var(--accent);
+    }
+
+    .timeline-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .timeline-school {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .timeline-date {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .timeline-major {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .meta-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin-bottom: 14px;
+    }
+
+    .meta-item {
+      padding: 8px 11px;
+      background: var(--bg-surface-alt);
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-color);
+      transition: border-color var(--transition);
+    }
+
+    .meta-item:hover {
+      border-color: var(--accent-border);
+    }
+
+    .meta-key {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 1px;
+    }
+
+    .meta-val {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .contact-quick {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border-strong);
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 11px;
+      border-radius: 9px;
+      background: var(--bg-surface-alt);
+      border: 1px solid var(--border-color);
+      font-size: 12.8px;
+      transition: border-color var(--transition);
+    }
+
+    .contact-row:hover {
+      border-color: var(--accent-border);
+    }
+
+    .contact-row-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-secondary);
+      overflow: hidden;
+    }
+
+    .contact-row-left span {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .copy-chip {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent);
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      flex-shrink: 0;
+      transition: all var(--transition);
+    }
+
+    .copy-chip:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    [data-theme="dark"] .copy-chip:hover {
+      color: #06131f;
+    }
+
+    /* =========================================
+       通用区块标题
+    ========================================= */
+    section.block {
+      padding: 52px 0;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 26px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .section-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .section-title {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .section-note {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    /* =========================================
+       实习经历卡片
+    ========================================= */
+    .exp-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .exp-card:hover {
+      border-color: var(--accent-border);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .exp-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: linear-gradient(180deg, var(--accent), var(--cyan));
+    }
+
+    .exp-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .exp-company {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .exp-company h3 {
+      font-size: 21px;
+      font-weight: 800;
+    }
+
+    .role-badge {
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .date-badge {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--text-muted);
+      padding: 5px 12px;
+      border-radius: 8px;
+      background: var(--bg-surface-alt);
+      border: 1px solid var(--border-color);
+    }
+
+    .exp-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .pillar {
+      background: var(--bg-surface-alt);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .pillar:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .pillar-num {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .pillar h4 {
+      font-size: 15.5px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .pillar p {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.68;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      font-size: 12px;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--bg-surface-alt);
+      border: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      transition: all var(--transition);
+    }
+
+    .tag:hover {
+      border-color: var(--accent-border);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    /* =========================================
+       项目经历卡片（真实项目图片 + 悬停动效）
+    ========================================= */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .project-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .project-card:hover {
+      border-color: var(--accent-border);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .project-visual {
+      background: var(--bg-surface-alt);
+      border-right: 1px solid var(--border-color);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      position: relative;
+    }
+
+    .project-visual-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+    }
+
+    /* 项目图片容器与悬停交互动效 */
+    .project-img-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: #0f172a;
+      cursor: zoom-in;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.35s ease, box-shadow 0.35s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .project-img-wrap::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 75%;
+      height: 100%;
+      background: linear-gradient(105deg, transparent 20%, rgba(255, 255, 255, 0.32) 50%, transparent 80%);
+      transform: skewX(-20deg);
+      transition: left 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+
+    .project-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+    }
+
+    .project-img-wrap.contain-mode {
+      background: #9eb0c9;
+    }
+
+    .project-img-wrap.contain-mode img {
+      object-fit: contain;
+    }
+
+    .project-img-caption {
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: rgba(15, 23, 42, 0.76);
+      backdrop-filter: blur(6px);
+      color: #f8fafc;
+      font-size: 12px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+
+    .project-img-wrap:hover {
+      border-color: var(--accent);
+      box-shadow: 0 12px 28px -6px var(--accent-border);
+      transform: translateY(-2px);
+    }
+
+    .project-img-wrap:hover::after {
+      left: 140%;
+    }
+
+    .project-img-wrap:hover img {
+      transform: scale(1.08);
+      filter: brightness(1.04) contrast(1.03);
+    }
+
+    .project-img-wrap:hover .project-img-caption {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .project-award-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 8px;
+      background: var(--gold-bg);
+      border: 1px solid var(--gold-border);
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+      width: fit-content;
+    }
+
+    .project-body {
+      padding: 24px 28px;
+    }
+
+    .project-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .project-title-wrap h3 {
+      font-size: 19px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .project-submeta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .project-points {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .project-point {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.68;
+      padding-left: 14px;
+      border-left: 2px solid var(--accent-border);
+      transition: border-color var(--transition);
+    }
+
+    .project-point:hover {
+      border-left-color: var(--accent);
+    }
+
+    .project-point strong {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    /* =========================================
+       专业技能矩阵（带进度条增长动画）
+    ========================================= */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .skill-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+    }
+
+    .skill-card:hover {
+      border-color: var(--accent-border);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .skill-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .skill-card-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .skill-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      transition: transform var(--transition);
+    }
+
+    .skill-card:hover .skill-icon {
+      transform: scale(1.08) rotate(-4deg);
+    }
+
+    .skill-level {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .skill-desc {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+
+    .skill-bar {
+      height: 6px;
+      background: var(--bg-surface-alt);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+
+    .skill-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent), var(--cyan));
+      transition: width 1s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html.js-anim .reveal:not(.visible) .skill-bar-fill {
+      width: 0% !important;
+    }
+
+    /* =========================================
+       科研竞赛荣誉面板
+    ========================================= */
+    .panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .panel-title {
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .filter-tabs {
+      display: inline-flex;
+      gap: 4px;
+      background: var(--bg-surface-alt);
+      padding: 3px;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+    }
+
+    .filter-tab {
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: all var(--transition);
+    }
+
+    .filter-tab.active {
+      background: var(--bg-surface);
+      color: var(--accent);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .awards-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .award-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 15px;
+      border-radius: 11px;
+      background: var(--bg-surface-alt);
+      border: 1px solid var(--border-color);
+      transition: all var(--transition);
+    }
+
+    .award-item:hover {
+      border-color: var(--accent-border);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .award-item.top-award {
+      grid-column: 1 / -1;
+      background: var(--gold-bg);
+      border-color: var(--gold-border);
+    }
+
+    .award-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .award-date {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .award-name {
+      font-size: 13.8px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .award-rank {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      flex-shrink: 0;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+
+    .award-item.top-award .award-rank {
+      background: var(--gold);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    [data-theme="dark"] .award-item.top-award .award-rank {
+      color: #1c1102;
+    }
+
+    /* =========================================
+       底部联系与简历下载卡片
+    ========================================= */
+    .contact-banner {
+      background: linear-gradient(135deg, var(--bg-surface), var(--bg-surface-alt));
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .contact-banner h2 {
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .contact-banner p {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      max-width: 500px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+    }
+
+    footer {
+      padding: 30px 0 42px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    /* =========================================
+       滚动渐显动画（渐进增强：无 JS 时默认全部可见）
+    ========================================= */
+    .reveal {
+      opacity: 1;
+      transform: none;
+      transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html.js-anim .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    html.js-anim .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 2500;
+      background: rgba(9, 14, 26, 0.86);
+      backdrop-filter: blur(8px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .lightbox.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .lightbox img {
+      max-width: min(960px, 92vw);
+      max-height: 78vh;
+      border-radius: 14px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+      transform: scale(0.95);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .lightbox.open img {
+      transform: scale(1);
+    }
+
+    .lightbox-title {
+      color: #f8fafc;
+      margin-top: 14px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 20px;
+      right: 24px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      font-size: 22px;
+      display: grid;
+      place-items: center;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .lightbox-close:hover {
+      background: rgba(255, 255, 255, 0.26);
+      transform: rotate(90deg);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--text-primary);
+      color: var(--bg-page);
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 3000;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* =========================================
+       响应式适配
+    ========================================= */
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .exp-pillars {
+        grid-template-columns: 1fr;
+      }
+      .project-card {
+        grid-template-columns: 1fr;
+      }
+      .project-visual {
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+      }
+      .awards-list {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* 触摸屏设备默认显示图片放大提示 */
+    @media (hover: none) {
+      .project-img-caption {
+        opacity: 1;
+        transform: translateY(0);
+        background: rgba(15, 23, 42, 0.65);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: var(--bg-surface);
+        border-bottom: 1px solid var(--border-color);
+        padding: 12px 24px 18px;
+        flex-direction: column;
+        align-items: stretch;
+        box-shadow: var(--shadow-md);
+      }
+      .nav-links.open {
+        display: flex;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+      .award-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .icon-btn .btn-label {
+        display: none;
+      }
+      .hero-cta .btn-primary,
+      .contact-actions .btn-primary,
+      .contact-actions .btn-secondary {
+        width: 100%;
+        justify-content: center;
+      }
+      .contact-banner {
+        padding: 24px 20px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff !important;
+        color: #000 !important;
+      }
+      .navbar, .scroll-progress, .hero-cta, .copy-chip, .filter-tabs, .contact-actions, .toast, .lightbox {
+        display: none !important;
+      }
+      .reveal, .hero-anim {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .exp-card, .project-card, .skill-card, .panel, .profile-card, .contact-banner {
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- 顶部导航 -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark">ZXH</div>
+        <div class="brand-text">
+          <span class="brand-name">朱旭桓</span>
+          <span class="brand-sub">MECHANICAL INTERN // BJTU</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">求职概览</a>
+        <a href="#experience">实习经历</a>
+        <a href="#projects">核心项目</a>
+        <a href="#skills">专业技能</a>
+        <a href="#awards">科研竞赛</a>
+        <a href="#contact">获取简历</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="icon-btn" href="./assets/resume.pdf" download="朱旭桓_机械设计实习生简历.pdf" title="下载 PDF 简历">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span class="btn-label">下载简历</span>
+        </a>
+        <button class="icon-btn" id="themeToggle" title="切换浅色/深色主题" aria-label="切换主题">
+          <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="打开菜单">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero 首屏：大标题 + 核心按钮 + 教育经历 -->
+    <section class="hero" id="about">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill hero-anim delay-1">
+            <span class="status-dot"></span>
+            正在求职 · 意向岗位：机械设计 / 结构工程师实习生
+          </div>
+
+          <h1 class="hero-banner-title hero-anim delay-2">
+            机械设计实习生求职个人简介
+          </h1>
+
+          <div class="hero-name-row hero-anim delay-2">
+            <span class="hero-name">朱旭桓</span>
+            <span class="eng-tag">北京交通大学 · 机械工程研一</span>
+            <span class="eng-tag">思看科技结构实习经历</span>
+          </div>
+
+          <p class="hero-subtitle hero-anim delay-3">
+            精密机电结构设计 · 机器人机构与 CAE 仿真 · 从概念到样机全闭环落地
+          </p>
+
+          <p class="hero-desc hero-anim delay-3">
+            具备扎实的机械传动、机器人运动学与有限元分析基础，拥有跟踪式三维扫描仪感知云台模组预研实习经验。擅长受限空间下的高密度机电光集成、正向结构创新设计以及“概念设计—工程出图—仿真校核—CNC/3D打印打样—实机调试”的全流程工程落地。
+          </p>
+
+          <!-- 首屏三按钮：查看实习经历 + 查看核心项目 + 联系我/获取简历（统一配色） -->
+          <div class="hero-cta hero-anim delay-4">
+            <a href="#experience" class="btn-primary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+              <span>查看实习经历</span>
+            </a>
+            <a href="#projects" class="btn-primary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+              <span>查看核心项目</span>
+            </a>
+            <a href="#contact" class="btn-primary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>联系我 / 获取简历</span>
+            </a>
+          </div>
+
+          <div class="kpi-grid hero-anim delay-5">
+            <div class="kpi-card">
+              <div class="kpi-val highlight">国特</div>
+              <div class="kpi-label">工创赛 200+ 队伍特等奖</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-val">7 项</div>
+              <div class="kpi-label">国家级 / 省级竞赛荣誉</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-val">20+</div>
+              <div class="kpi-label">精密光学与电路高密度集成</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-val">全闭环</div>
+              <div class="kpi-label">概念 · 仿真 · 加工 · 调试</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右侧：教育经历 + 基本档案 + 快速联系 -->
+        <aside class="profile-card hero-anim delay-3">
+          <div class="card-section-label">
+            <span>EDUCATION // 教育经历</span>
+            <span>BJTU &amp; HAUT</span>
+          </div>
+
+          <div class="hero-edu-box">
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div class="timeline-top">
+                  <span class="timeline-school">北京交通大学</span>
+                  <span class="timeline-date">2026.09 — 至今</span>
+                </div>
+                <div class="timeline-major">机械工程 · 硕士研究生（研一在读）</div>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div class="timeline-top">
+                  <span class="timeline-school">河南工业大学</span>
+                  <span class="timeline-date">2022.09 — 2026.07</span>
+                </div>
+                <div class="timeline-major">过程装备与控制工程 · 学士 | CET-6：470</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="meta-list">
+            <div class="meta-item">
+              <div class="meta-key">出生年月</div>
+              <div class="meta-val mono">2003.10</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-key">籍贯 / 民族</div>
+              <div class="meta-val">福建泉州 · 汉族</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-key">政治面貌</div>
+              <div class="meta-val">共青团员</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-key">英语能力</div>
+              <div class="meta-val mono">CET-6 (470)</div>
+            </div>
+          </div>
+
+          <div class="contact-quick">
+            <div class="contact-row">
+              <div class="contact-row-left">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span class="mono">13559581151</span>
+              </div>
+              <button class="copy-chip" data-copy="13559581151">复制电话</button>
+            </div>
+            <div class="contact-row">
+              <div class="contact-row-left">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                <span class="mono">zxh13559581151@163.com</span>
+              </div>
+              <button class="copy-chip" data-copy="zxh13559581151@163.com">复制邮箱</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 实习经历 -->
+    <section class="block reveal" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">01 // INTERNSHIP EXPERIENCE</div>
+            <h2 class="section-title">实习经历</h2>
+          </div>
+          <span class="section-note">精密三维视觉硬件预研 · 从概念到首台物理样机落地</span>
+        </div>
+
+        <article class="exp-card">
+          <div class="exp-top">
+            <div class="exp-company">
+              <h3>杭州思看科技</h3>
+              <span class="role-badge">结构工程师</span>
+            </div>
+            <span class="date-badge">2026.06 — 2026.09</span>
+          </div>
+
+          <div class="exp-pillars">
+            <div class="pillar">
+              <div class="pillar-num">MODULE 01 // 关节传动与结构设计</div>
+              <h4>两自由度感知云台“轴台一体化”</h4>
+              <p>
+                参与跟踪式扫描仪产品预研，负责扫描仪两自由度（水平/俯仰）感知云台模组结构设计。主导俯仰传动轴与核心搭载平台的“轴台一体化”设计，结合受力分析完成内部轴承、密封件等标准件选型与布局，显著提升关节运动刚度与双轴传动精度。
+              </p>
+            </div>
+
+            <div class="pillar">
+              <div class="pillar-num">MODULE 02 // 机电光多模态集成</div>
+              <h4>受限空间高密度堆叠设计</h4>
+              <p>
+                跨部门协同光学与硬件控制团队，在核心感知平台上成功集成 <strong>20 余个精密光学元器件</strong>及多块控制电路板；综合校核公差配合、走线空间与装配干涉，确保光路系统高稳定性与整机空间利用率最优。
+              </p>
+            </div>
+
+            <div class="pillar">
+              <div class="pillar-num">MODULE 03 // 全闭环工程落地</div>
+              <h4>首台物理样机组装与调试</h4>
+              <p>
+                主导该预研模块“概念设计—图纸输出—打样验证—装配调试”全闭环开发。输出规范三维模型、二维工程图及含核心标准件 BOM 清单；全程管控 3D 打印手板与外发 CNC 零件质量，定位并解决早期多项干涉问题。
+              </p>
+            </div>
+          </div>
+
+          <div class="tag-row">
+            <span class="tag">跟踪式三维扫描仪</span>
+            <span class="tag">两自由度云台模组</span>
+            <span class="tag">轴台一体化设计</span>
+            <span class="tag">机电光高密度集成</span>
+            <span class="tag">公差配合与BOM</span>
+            <span class="tag">CNC / 3D打印管控</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 核心项目经历（含实拍与三维模型渲染图） -->
+    <section class="block reveal" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">02 // FEATURED PROJECTS</div>
+            <h2 class="section-title">核心项目经历</h2>
+          </div>
+          <span class="section-note">悬停预览动效 · 点击项目图片可高清放大查看结构细节</span>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 项目一：太阳能电动轨迹车 -->
+          <article class="project-card">
+            <div class="project-visual">
+              <span class="project-visual-label">FIG 01 // 太阳能电动轨迹车实机</span>
+              <div class="project-img-wrap" data-lightbox="true" data-title="太阳能电动轨迹车 — 非圆凸轮与精密减速传动实机结构">
+                <img src="./assets/solar-car.jpg" alt="中国大学生工程实践与创新能力大赛太阳能电动轨迹车实拍图" loading="lazy" />
+                <div class="project-img-caption">
+                  <span>实机内部传动与太阳能组件</span>
+                  <span>点击放大 ↗</span>
+                </div>
+              </div>
+              <div class="project-award-chip">★ 国家级特等奖（200+ 支队伍）</div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-head">
+                <div class="project-title-wrap">
+                  <h3>中国大学生工程实践与创新能力大赛（太阳能电动轨迹车）</h3>
+                  <div class="project-submeta">
+                    <span>角色：<strong>项目负责人</strong></span>
+                    <span>·</span>
+                    <span class="mono">2025.04 — 2025.08</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-points">
+                <div class="project-point">
+                  <strong>机械传动与转向架构设计：</strong>针对特定轨迹自动驾驶需求，主导设计基于“减速传动—非圆凸轮—导轨滑块”的纯机械转向系统。动力由超级电容驱动主动轮经精密减速机构传递至前置凸轮轴，通过凸轮廓线驱动从动轴与直线导轨滑块，精准控制前轮转向角，实现高可靠性物理轨迹跟随。
+                </div>
+                <div class="project-point">
+                  <strong>运动学建模与凸轮廓线算法：</strong>结合整车轴距、轮距等结构参数与目标行驶路线，利用 MATLAB 建立车辆转向运动学模型，逆向求解生成凸轮精确轮廓坐标，并导入三维软件完成复杂曲面建模与机构运动学仿真验证。
+                </div>
+                <div class="project-point">
+                  <strong>整车 CAE 分析与全流程加工落地：</strong>运用有限元分析对底盘及核心转向构件进行力学分析与轻量化设计，通过增设加强筋与局部壁厚优化，在不增加自重的前提下显著提升关键部件刚度。独立完成 3D 打印、机械零件加工与实车调试，最终在 200 余支队伍中斩获国家级特等奖。
+                </div>
+              </div>
+
+              <div class="tag-row">
+                <span class="tag">非圆凸轮机构</span>
+                <span class="tag">MATLAB 运动学逆解</span>
+                <span class="tag">ANSYS 轻量化优化</span>
+                <span class="tag">复杂曲面建模</span>
+                <span class="tag">3D打印与机加工</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 项目二：粉仓内壁清理机器人 -->
+          <article class="project-card">
+            <div class="project-visual">
+              <span class="project-visual-label">FIG 02 // 粉仓清理机器人三维模型</span>
+              <div class="project-img-wrap contain-mode" data-lightbox="true" data-title="粉仓内壁清理机器人 — 双作用气缸变径支撑整机三维设计">
+                <img src="./assets/silo-robot.jpg" alt="粉仓内壁清理机器人三维模型渲染图" loading="lazy" />
+                <div class="project-img-caption">
+                  <span>悬吊与双作用气缸变径架构</span>
+                  <span>点击放大 ↗</span>
+                </div>
+              </div>
+              <div class="project-award-chip">★ 三维数字化创新设计大赛 省级一等奖</div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-head">
+                <div class="project-title-wrap">
+                  <h3>粉仓内壁清理机器人（概念项目）</h3>
+                  <div class="project-submeta">
+                    <span>角色：<strong>项目负责人</strong></span>
+                    <span>·</span>
+                    <span class="mono">2025.05 — 2025.08</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-points">
+                <div class="project-point">
+                  <strong>变构型架构设计：</strong>针对粉仓“狭窄入口与大跨度内部空间”的极端工况约束，主导完成整机正向概念设计。提出“收拢—展开”式变径支撑系统，利用双作用气缸兼顾伸缩执行、核心骨架支撑与柔性避震三大功能，有效缓解末端作业时的刚性冲击。
+                </div>
+                <div class="project-point">
+                  <strong>深度 CAE 仿真与力学理论验证：</strong>在无实物测试环境下，运用有限元分析对机器人在悬吊及极限展开状态下的支撑臂进行深度受力校核，针对性优化气缸根部铰接结构参数，保障极端工况下的结构安全性。
+                </div>
+                <div class="project-point">
+                  <strong>结构设计建模与轻量化评估：</strong>统筹整机结构布局与空间干涉检查，完成三维整机建模与轻量化评估，系统输出“需求推演—选型计算—力学校验”完整前期预研方案，荣获河南三维数字化创新设计大赛省级一等奖。
+                </div>
+              </div>
+
+              <div class="tag-row">
+                <span class="tag">变构型机器人</span>
+                <span class="tag">双作用气缸集成</span>
+                <span class="tag">悬吊极限工况 CAE</span>
+                <span class="tag">铰接参数优化</span>
+                <span class="tag">正向预研方案</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 专业技能 -->
+    <section class="block reveal" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">03 // TECHNICAL CAPABILITIES</div>
+            <h2 class="section-title">专业技能矩阵</h2>
+          </div>
+          <span class="section-note">软件工具 · 理论基础 · 工程制造全栈能力</span>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <div class="skill-card-title">
+                <span class="skill-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                    <line x1="12" y1="22.08" x2="12" y2="12"/>
+                  </svg>
+                </span>
+                三维建模与工程出图
+              </div>
+              <span class="skill-level">核心专长</span>
+            </div>
+            <p class="skill-desc">
+              熟练使用 SolidWorks、Creo、AutoCAD 进行复杂曲面与整机三维建模、二维工程图输出、形位公差标注及标准 BOM 表制作，熟悉常见工程材料选型与机加工工艺规范。
+            </p>
+            <div class="skill-bar"><div class="skill-bar-fill" style="width: 94%"></div></div>
+            <div class="tag-row">
+              <span class="tag">SolidWorks</span>
+              <span class="tag">Creo</span>
+              <span class="tag">AutoCAD</span>
+              <span class="tag">公差标注</span>
+              <span class="tag">BOM制作</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <div class="skill-card-title">
+                <span class="skill-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                  </svg>
+                </span>
+                CAE 仿真与机器人运动学
+              </div>
+              <span class="skill-level">熟练应用</span>
+            </div>
+            <p class="skill-desc">
+              具备机器人运动学与动力学基础知识，熟练运用 ANSYS 进行静力学有限元仿真、应力集中分析与轻量化结构优化；能够结合 MATLAB 进行机构运动学建模与参数逆向求解。
+            </p>
+            <div class="skill-bar"><div class="skill-bar-fill" style="width: 88%"></div></div>
+            <div class="tag-row">
+              <span class="tag">ANSYS 有限元</span>
+              <span class="tag">MATLAB</span>
+              <span class="tag">机器人运动学</span>
+              <span class="tag">受力校核</span>
+              <span class="tag">轻量化设计</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <div class="skill-card-title">
+                <span class="skill-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                  </svg>
+                </span>
+                机械传动与关键件选型
+              </div>
+              <span class="skill-level">扎实掌握</span>
+            </div>
+            <p class="skill-desc">
+              熟悉常见机械传动方式（减速机构、凸轮滑块、气动执行等），熟练掌握电机、减速器、编码器、轴承及密封件等核心零部件的计算选型与紧凑空间布局。
+            </p>
+            <div class="skill-bar"><div class="skill-bar-fill" style="width: 90%"></div></div>
+            <div class="tag-row">
+              <span class="tag">电机/减速器选型</span>
+              <span class="tag">编码器/轴承布局</span>
+              <span class="tag">气动执行</span>
+              <span class="tag">密封与配合</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <div class="skill-card-title">
+                <span class="skill-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                  </svg>
+                </span>
+                样机落地与综合素质
+              </div>
+              <span class="skill-level">全流程闭环</span>
+            </div>
+            <p class="skill-desc">
+              具备独立整机结构设计、打样管控（3D 打印手板、外发 CNC 加工验收）、首台样机装配与实机干涉排查能力；具备跨光学/硬件部门协同沟通经验，通过大学英语六级（CET6：470）。
+            </p>
+            <div class="skill-bar"><div class="skill-bar-fill" style="width: 92%"></div></div>
+            <div class="tag-row">
+              <span class="tag">3D打印/CNC打样</span>
+              <span class="tag">样机装配调试</span>
+              <span class="tag">跨部门协同</span>
+              <span class="tag">英语六级 CET-6</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 科研竞赛荣誉 -->
+    <section class="block reveal" id="awards">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">04 // COMPETITION HONORS</div>
+            <h2 class="section-title">科研竞赛荣誉</h2>
+          </div>
+          <span class="section-note">4 项国家级奖项 · 3 项省级奖项</span>
+        </div>
+
+        <div class="panel">
+          <div class="panel-title">
+            <span>获奖清单</span>
+            <div class="filter-tabs" role="tablist" aria-label="竞赛级别筛选">
+              <button class="filter-tab active" data-filter="all">全部 (7)</button>
+              <button class="filter-tab" data-filter="national">国家级 (4)</button>
+              <button class="filter-tab" data-filter="provincial">省级 (3)</button>
+            </div>
+          </div>
+
+          <div class="awards-list" id="awardsList">
+            <div class="award-item top-award" data-level="national">
+              <div class="award-left">
+                <span class="award-date">2025.08</span>
+                <span class="award-name">中国大学生工程实践与创新能力大赛</span>
+              </div>
+              <span class="award-rank">国家级特等奖</span>
+            </div>
+
+            <div class="award-item" data-level="national">
+              <div class="award-left">
+                <span class="award-date">2024.07</span>
+                <span class="award-name">“高教杯”全国大学生先进成图技术与产品信息建模大赛团体赛</span>
+              </div>
+              <span class="award-rank">国家级二等奖</span>
+            </div>
+
+            <div class="award-item" data-level="national">
+              <div class="award-left">
+                <span class="award-date">2024.07</span>
+                <span class="award-name">“高教杯”全国大学生先进成图技术与产品信息建模大赛</span>
+              </div>
+              <span class="award-rank">国家级三等奖</span>
+            </div>
+
+            <div class="award-item" data-level="national">
+              <div class="award-left">
+                <span class="award-date">2024.07</span>
+                <span class="award-name">全国大学生先进成图技术与产品信息建模大赛数字化创新设计赛道</span>
+              </div>
+              <span class="award-rank">国家级三等奖</span>
+            </div>
+
+            <div class="award-item" data-level="provincial">
+              <div class="award-left">
+                <span class="award-date">2025.06</span>
+                <span class="award-name">全国三维数字化创新设计大赛十七周年精英联赛</span>
+              </div>
+              <span class="award-rank">省级一等奖</span>
+            </div>
+
+            <div class="award-item" data-level="provincial">
+              <div class="award-left">
+                <span class="award-date">2025.04</span>
+                <span class="award-name">中国大学生工程实践与创新能力大赛河南赛区</span>
+              </div>
+              <span class="award-rank">省级一等奖</span>
+            </div>
+
+            <div class="award-item" data-level="provincial">
+              <div class="award-left">
+                <span class="award-date">2025.06</span>
+                <span class="award-name">中国机器人人工智能大赛</span>
+              </div>
+              <span class="award-rank">省级二等奖</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系我与获取简历（复制邮箱 + 复制手机号 + PDF 简历下载） -->
+    <section class="block reveal" id="contact">
+      <div class="container">
+        <div class="contact-banner">
+          <div>
+            <div class="section-eyebrow">05 // CONTACT &amp; RESUME</div>
+            <h2>期待获得机械设计 / 结构研发实习机会</h2>
+            <p>
+              感谢您的浏览！您可以一键复制我的邮箱或手机号联系面试，也可以直接下载我的完整版 PDF 简历存档。
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a href="./assets/resume.pdf" download="朱旭桓_机械设计实习生简历.pdf" class="btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              下载 PDF 简历
+            </a>
+            <button class="btn-secondary" data-copy="zxh13559581151@163.com">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              复制邮箱：zxh13559581151@163.com
+            </button>
+            <button class="btn-secondary" data-copy="13559581151">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              复制手机号：13559581151
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 朱旭桓 · 机械设计实习生求职个人简介 | 北京交通大学 机械工程</p>
+    </div>
+  </footer>
+
+  <!-- 高清图片预览灯箱 -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="项目图片放大预览">
+    <button class="lightbox-close" id="lightboxClose" aria-label="关闭预览">×</button>
+    <img id="lightboxImg" src="" alt="" />
+    <div class="lightbox-title" id="lightboxTitle"></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const themeToggle = document.getElementById("themeToggle");
+      const themeIcon = document.getElementById("themeIcon");
+      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+      const navLinks = document.getElementById("navLinks");
+      const scrollProgress = document.getElementById("scrollProgress");
+      const toast = document.getElementById("toast");
+
+      // 1. 主题切换与本地记忆
+      function setTheme(theme) {
+        root.setAttribute("data-theme", theme);
+        try { localStorage.setItem("zxh-theme", theme); } catch (e) {}
+        themeIcon.innerHTML = theme === "dark"
+          ? '<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>'
+          : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+      }
+
+      const savedTheme = (() => {
+        try { return localStorage.getItem("zxh-theme"); } catch (e) { return null; }
+      })();
+      if (savedTheme === "dark" || savedTheme === "light") {
+        setTheme(savedTheme);
+      }
+
+      themeToggle.addEventListener("click", () => {
+        const current = root.getAttribute("data-theme");
+        setTheme(current === "dark" ? "light" : "dark");
+      });
+
+      // 2. 移动端导航菜单
+      mobileMenuBtn.addEventListener("click", () => {
+        navLinks.classList.toggle("open");
+      });
+      navLinks.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => navLinks.classList.remove("open"));
+      });
+
+      // 3. 顶部进度条与导航高亮
+      const sections = Array.from(document.querySelectorAll("section[id]"));
+      const navItems = Array.from(navLinks.querySelectorAll("a"));
+
+      function onScroll() {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
+        scrollProgress.style.width = pct + "%";
+
+        let currentId = "about";
+        for (const sec of sections) {
+          if (scrollTop >= sec.offsetTop - 135) {
+            currentId = sec.id;
+          }
+        }
+        navItems.forEach((a) => {
+          a.classList.toggle("active", a.getAttribute("href") === "#" + currentId);
+        });
+      }
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+
+      // 4. 滚动渐显动画（仅在支持 IntersectionObserver 时启用，带滚动兜底确保绝不隐藏）
+      const reveals = Array.from(document.querySelectorAll(".reveal"));
+      if ("IntersectionObserver" in window) {
+        root.classList.add("js-anim");
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.05, rootMargin: "0px 0px -20px 0px" });
+
+        reveals.forEach((el) => observer.observe(el));
+
+        // 兜底：若 1.2 秒后仍有元素在视口附近未触发，直接显示
+        window.addEventListener("scroll", () => {
+          reveals.forEach((el) => {
+            if (!el.classList.contains("visible")) {
+              const rect = el.getBoundingClientRect();
+              if (rect.top < window.innerHeight + 60) {
+                el.classList.add("visible");
+              }
+            }
+          });
+        }, { passive: true });
+      }
+
+      // 5. 竞赛荣誉筛选
+      const filterTabs = document.querySelectorAll(".filter-tab");
+      const awardItems = document.querySelectorAll(".award-item");
+      filterTabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          filterTabs.forEach((t) => t.classList.remove("active"));
+          tab.classList.add("active");
+          const filter = tab.getAttribute("data-filter");
+          awardItems.forEach((item) => {
+            const level = item.getAttribute("data-level");
+            item.style.display = (filter === "all" || filter === level) ? "flex" : "none";
+          });
+        });
+      });
+
+      // 6. 项目图片点击放大灯箱
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightboxImg");
+      const lightboxTitle = document.getElementById("lightboxTitle");
+      const lightboxClose = document.getElementById("lightboxClose");
+
+      function openLightbox(src, title) {
+        lightboxImg.src = src;
+        lightboxImg.alt = title;
+        lightboxTitle.textContent = title;
+        lightbox.classList.add("open");
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("open");
+      }
+
+      document.querySelectorAll("[data-lightbox]").forEach((wrap) => {
+        wrap.addEventListener("click", () => {
+          const imgEl = wrap.querySelector("img");
+          if (imgEl) {
+            openLightbox(imgEl.src, wrap.getAttribute("data-title") || "");
+          }
+        });
+      });
+
+      lightboxClose.addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && lightbox.classList.contains("open")) {
+          closeLightbox();
+        }
+      });
+
+      // 7. 一键复制联系方式 + Toast 提示
+      let toastTimer = null;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove("show"), 2200);
+      }
+
+      document.querySelectorAll("[data-copy]").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const text = btn.getAttribute("data-copy");
+          let copied = false;
+          try {
+            if (navigator.clipboard && window.isSecureContext) {
+              await navigator.clipboard.writeText(text);
+              copied = true;
+            }
+          } catch (e) {}
+
+          if (!copied) {
+            try {
+              const ta = document.createElement("textarea");
+              ta.value = text;
+              ta.setAttribute("readonly", "");
+              ta.style.position = "fixed";
+              ta.style.opacity = "0";
+              ta.style.left = "-9999px";
+              document.body.appendChild(ta);
+              ta.focus();
+              ta.setSelectionRange(0, text.length);
+              copied = document.execCommand("copy");
+              document.body.removeChild(ta);
+            } catch (e) {
+              copied = false;
+            }
+          }
+
+          showToast(copied ? ("已复制到剪贴板：" + text) : ("请长按手动复制：" + text));
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
